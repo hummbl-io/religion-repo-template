@@ -1,0 +1,54 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Secrets -- never commit these in a faith repo
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ecdsa
+.netrc
+credentials.json
+secrets.yml
+
+# Python / tooling (present only if a series repo adds scripts)
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# Local scratch
+scratch/
+_tmp/
+
+# HUMMBL fleet -- internal runtime state must never enter a faith repo
+_internal/
+_between/
+_external/
+_state/
+
+# Personal data quarantine
+#
+# If you are staging parish records, homilies, or pastoral notes, park them
+# here rather than in the working tree until the redaction pass is done.
+# See CONTRIBUTING.md.
+private/
+_pii/
+
+# Large binaries (scanned documents, audio of homilies)
+*.mp3
+*.mp4
+*.zip
+*.7z

@@ -1,0 +1,47 @@
+Copyright {{YEAR}} HUMMBL, LLC
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+--
+--
+NOTE FOR TEMPLATE USERS
+------------------------
+This is the short-form Apache-2.0 notice, which is the HUMMBL fleet convention
+(per rules/repository-publication-flip.md). It is a NOTICE, not the license.
+
+Two things you must handle before publishing:
+
+1. THE FULL LICENSE TEXT MUST BE PRESENT as a LICENSE file in the repo root.
+   Copy the complete Apache License, Version 2.0 from
+   http://www.apache.org/licenses/LICENSE-2.0 and replace this file's contents
+   with it. Keep this short notice as NOTICE if you want it retained.
+
+2. COPYRIGHT HOLDER. The fleet default is "HUMMBL, LLC". If this repo is
+   personal rather than HUMMBL work, change it to the actual holder and
+   declare the deviation in the README license section.
+
+--
+--
+ALTERNATIVES
+------------
+- CC0-1.0: suitable for reference tables, calendars, and indexes with no
+  original prose (awesome.re convention). Do NOT use for devotional writing,
+  prayer text, or personal reflections -- a public-domain dedication is
+  almost never what the author intends.
+
+- All rights reserved / no license: valid for purely personal repositories.
+  State it explicitly in the README so the absence is not read as an
+  accident.
+
+Choose deliberately and record the choice. An absent or mismatched license is
+the single most common defect in a documentation repo.

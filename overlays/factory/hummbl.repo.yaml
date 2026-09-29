@@ -1,0 +1,50 @@
+# hummbl.repo.yaml — {{REPO_NAME}}
+#
+# Factory-profile overlay from religion-repo-template.
+# Starter derived from hummbl-io/.github/governance/templates/hummbl.repo.yaml.
+# Replace every {{...}} placeholder and delete this banner.
+# Schema: hummbl-repo-manifest@0.1
+
+schema: "hummbl-repo-manifest@0.1"
+
+repo:
+  full_name: "{{REPO_NAME}}"
+  name: "{{REPO_NAME}}"
+  visibility: "private"
+  default_branch: "main"
+  status: "active"
+
+purpose:
+  type: "docs"
+  summary: "{{DESCRIPTION}}"
+  source_of_record: "git"
+
+authority:
+  steward: "Reuben Bowlby"
+  approving_human: "Reuben Bowlby"
+  agents_file: "AGENTS.md"
+
+governance:
+  agents_required: true
+  receipts_dir: "_receipts/"
+
+docs:
+  readme: "README.md"
+  constitution: "CONSTITUTION.md"
+  agents: "AGENTS.md"
+  contributing: "CONTRIBUTING.md"
+  security: "SECURITY.md"
+
+# NOTE: the stock governance template also declares doctrine, krineia,
+# changelog, and codeowners entries. They are intentionally omitted here
+# because a documentation-type faith repo does not carry those surfaces, and
+# declaring a path that does not exist would be a dangling reference.
+#
+# UNVERIFIED: this overlay was written without access to
+# hummbl-repo-manifest.schema.json. Whether the `docs` block permits omitted
+# keys was NOT checked. Verify against the schema before applying this profile,
+# or run scripts/validate_repository.py from hummbl-repo-factory.
+
+# NOTE: `krineia` is omitted for the same reason. If you adopt a krineia chain,
+# set krineia_required: true above and add the full krineia block including a
+# real validator command -- do not copy a placeholder validator path.
