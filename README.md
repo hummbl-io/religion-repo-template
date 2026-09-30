@@ -46,6 +46,8 @@ Archetype definitions: `ARCHETYPES.md`.
 | `{{DESCRIPTION}}` | Scope sentence | `Notes, sources, and reference material on the Roman Catholic Church.` |
 | `{{TRADITION}}` | Tradition scope | `Roman Catholic (Latin Church)` |
 | `{{YEAR}}` | Copyright year | `2026` |
+| `{{DATE}}` | ISO date (factory profile only) | `2026-09-30` |
+| `{{ACTOR}}` | Bootstrap actor (factory profile only) | `operator` |
 
 `REPO_NAME` appears in `AGENTS.md` and `SECURITY.md`; `TITLE`/`TAGLINE`/`DESCRIPTION`
 appear in `skeleton-README.md` and `CONTRIBUTING.md`; `TRADITION` appears in
@@ -70,28 +72,22 @@ appear in `skeleton-README.md` and `CONTRIBUTING.md`; `TRADITION` appears in
 | `.gitattributes` | Canonical LF normalization (never normalize binaries) |
 | `.gitignore` | Keys, env, and fleet-internal exclusions |
 
-### factory (opt-in) — INCOMPLETE
+### factory (opt-in)
 
-> **Status: does not pass `validate_repository.py` today.** 2 of the 5 files
-> `validate_repository.py` requires are present. `docs/admission.md` was
-> deliberately not written (operator declined this session);
-> `docs/consolidation-plan.md` and `_receipts/bootstrap.jsonl` are not yet
-> written. Do not apply this profile expecting a passing repo — it will fail
-> validation until the remaining files exist.
-
-`overlays/factory/` is intended to add what `validate_repository.py` requires and
-the light profile omits:
+`overlays/factory/` adds what `validate_repository.py` requires and the light
+profile omits:
 
 | File | Purpose | Present |
 |------|---------|---------|
 | `CONSTITUTION.md` | Repo constitution — may be stricter than the standard, never weaker | yes |
 | `hummbl.repo.yaml` | Repo manifest (`hummbl-repo-manifest@0.1`) | yes |
-| `docs/admission.md` | Admission record | **no** |
-| `docs/consolidation-plan.md` | Consolidation path declaration | **no** |
-| `_receipts/bootstrap.jsonl` | Bootstrap receipt | **no** |
+| `docs/admission.md` | Admission record (Phase -1 packet) | yes |
+| `docs/consolidation-plan.md` | Consolidation path declaration | yes |
+| `_receipts/bootstrap.jsonl` | Bootstrap receipt | yes |
 
 Apply by copying the contents of `overlays/factory/` into the repo root, then
-substituting `{{REPO_NAME}}`, `{{DESCRIPTION}}`, `{{TRADITION}}`, and `{{YEAR}}`.
+substituting `{{REPO_NAME}}`, `{{DESCRIPTION}}`, `{{TRADITION}}`, `{{YEAR}}`,
+`{{DATE}}`, and `{{ACTOR}}`.
 
 Also unverified: whether the stock manifest schema permits omitting `doctrine`,
 `krineia`, `changelog`, and `codeowners` from the `docs` block. `hummbl-repo-manifest.schema.json`
